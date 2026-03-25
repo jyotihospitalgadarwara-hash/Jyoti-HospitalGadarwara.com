@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jyoti Hospital Gadarwara | Multi-Specialty Care</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #004a99;
+            --secondary: #00aaff;
+            --accent: #2ecc71;
+            --light: #f4f7f6;
+            --dark: #1a252f;
+            --white: #ffffff;
+        }
+
+        * { box-sizing: border-box; scroll-behavior: smooth; }
+        body { font-family: 'Poppins', sans-serif; margin: 0; color: var(--dark); line-height: 1.6; background-color: var(--white); overflow-x: hidden; }
+
+        /* Ticker */
+        .ticker-wrap {
+            width: 100%; overflow: hidden; background-color: var(--primary); color: white;
+            padding: 10px 0; position: fixed; top: 0; z-index: 3000;
+        }
+        .ticker {
+            display: inline-block; white-space: nowrap; font-weight: 600;
+            animation: ticker 25s linear infinite;
+        }
+        @keyframes ticker {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+
+        /* Navigation */
+        header { background: var(--white); padding: 15px 8%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 20px rgba(0,0,0,0.1); position: sticky; top: 44px; z-index: 2000; }
+        .logo-box h1 { margin: 0; color: var(--primary); font-size: 1.5rem; text-transform: uppercase; letter-spacing: 1px; }
+        nav ul { list-style: none; display: flex; margin: 0; padding: 0; }
+        nav ul li { margin-left: 25px; }
+        nav ul li a { text-decoration: none; color: var(--dark); font-weight: 600; transition: 0.3s; }
+        nav ul li a:hover { color: var(--secondary); }
+
+        /* Hero */
+        .hero { 
+            height: 60vh; 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1600&q=80');
+            background-size: cover; background-position: center;
+            display: flex; align-items: center; justify-content: center; text-align: center; color: var(--white); padding-top: 50px;
+        }
+        .hero-content h2 { font-size: 3.2rem; margin-bottom: 10px; font-weight: 700; }
+        .btn-call { background: var(--accent); color: white; padding: 16px 45px; border-radius: 50px; text-decoration: none; font-weight: bold; display: inline-block; transition: 0.3s; border: none; }
+        .btn-call:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+
+        /* Gallery */
+        section { padding: 60px 10%; }
+        .section-title { font-size: 2.3rem; text-align: center; margin-bottom: 40px; color: var(--primary); font-weight: 700; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .gallery-item { height: 350px; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1); background: #eee; position: relative; }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; }
+        .img-label { position: absolute; bottom: 0; width: 100%; background: rgba(0,0,0,0.6); color: white; padding: 8px; text-align: center; font-size: 0.9rem; }
+
+        /* Services */
+        .services-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .service-category { background: var(--white); padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); border-top: 5px solid var(--secondary); }
+        .service-list { list-style: none; padding: 0; }
+        .service-list li { margin-bottom: 10px; padding-left: 25px; position: relative; }
+        .service-list li::before { content: "✔"; position: absolute; left: 0; color: var(--accent); font-weight: bold; }
+
+        /* Contact & Map */
+        .contact-container { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+        .contact-info { background: var(--dark); color: white; padding: 40px; border-radius: 20px; }
+        .map-box { height: 450px; border-radius: 20px; overflow: hidden; border: 3px solid #eee; background: #e5e3df; }
+
+        footer { background: #111; color: #fff; padding: 30px; text-align: center; font-size: 0.9rem; }
+
+        @media (max-width: 768px) { .contact-container { grid-template-columns: 1fr; } .hero-content h2 { font-size: 2rem; } }
+    </style>
+</head>
+<body>
+
+    <div class="ticker-wrap">
+        <div class="ticker">
+            🏥 JYOTI HOSPITAL GADARWARA | 📞 9754986946 | NEAR SHAKKAR RIVER BRIDGE | OPEN 24/7 | SPECIALISTS IN MATERNITY, NICU, AND PATHOLOGY
+        </div>
+    </div>
+
+    <header>
+        <div class="logo-box"><h1>Jyoti Hospital</h1></div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#location">Find Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Compassionate Healthcare</h2>
+            <p>Trusted Care for Mothers and Children in Gadarwara.</p>
+            <a href="tel:9754986946" class="btn-call">Book Appointment Now</a>
+        </div>
+    </section>
+
+    <section id="services" style="background: var(--light);">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-container">
+            <div class="service-category">
+                <h3>Women & Child Health</h3>
+                <ul class="service-list">
+                    <li>Obstetrics & Gynecology (Deliveries)</li>
+                    <li>Pediatric Care & Vaccinations</li>
+                    <li>NICU Intensive Care</li>
+                </ul>
+            </div>
+            <div class="service-category">
+                <h3>Diagnostics & Lab</h3>
+                <ul class="service-list">
+                    <li>Pathology & Blood Analysis</li>
+                    <li>Hormone & Thyroid Testing</li>
+                    <li>Diagnostic Screenings</li>
+                </ul>
+            </div>
+            <div class="service-category">
+                <h3>Emergency & Support</h3>
+                <ul class="service-list">
+                    <li>24/7 Emergency Casualty</li>
+                    <li>General Medicine</li>
+                    <li>Inpatient Wards & Wheelchair Access</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2 class="section-title">Facility Gallery</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80" alt="Hospital Entrance">
+                <div class="img-label">Modern Hospital Entrance</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=800&q=80" alt="Maternity Ultrasound">
+                <div class="img-label">Specialized Maternity Care</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=800&q=80" alt="Medical Staff">
+                <div class="img-label">Expert Medical Team</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="location">
+        <h2 class="section-title">Find Us</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Location Details</h3>
+                <p>📍 <strong>Address:</strong><br>
+                Jyoti Hospital, Main Road,<br>
+                Near Shakkar River Bridge,<br>
+                Gadarwara, Madhya Pradesh 487551</p>
+                <p>📞 <strong>Emergency:</strong> 9754986946</p>
+                <a href="https://www.google.com/maps/dir/?api=1&destination=22.9298,78.7868" target="_blank" class="btn-call" style="background: var(--secondary); width: 100%; text-align: center; margin-top: 20px;">🚀 Get Directions</a>
+            </div>
+            <div class="map-box">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3674.394!2d78.7868!3d22.9298!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCsDU1JzQ3LjMiTiA3OMKwNDcnMTIuNSJF!5e0!3m2!1sen!2sin!4v1711364500000!5m2!1sen!2sin" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Jyoti Hospital Gadarwara | Designed by RVindustrie</p>
+    </footer>
+
+</body>
+</html>
